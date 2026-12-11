@@ -133,8 +133,8 @@ const chapitres = [
         numero: 13,
         nom: "Dérivation",
         visible: true,
-        afficherComplet: false,
-        afficherCorrige: false,
+        afficherComplet: true,
+        afficherCorrige: true,
         memes: [
             { label: "Dérivable implique continu", url: "https://www.instagram.com/reel/DP8luEBib9q/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" },
             { label: "Toboggan affine par morceaux", url: "https://www.instagram.com/reel/DFabKTpOoid/?utm_source=ig_web_copy_link&igsh=MTJoend3Zno1eTVlOA==" }
@@ -143,8 +143,8 @@ const chapitres = [
     {
         numero: 14,
         nom: "Matrices",
-        visible: false,
-        afficherComplet: false,
+        visible: true,
+        afficherComplet: true,
         afficherCorrige: false,
         memes: [
             { label: "No better answer", url: "doc-eleves/memes/tweet.png" },
